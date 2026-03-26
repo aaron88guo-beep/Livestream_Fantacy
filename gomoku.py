@@ -24,7 +24,7 @@ class Gomoku:
             for col in range(self.size):
                 if self.board[row][col] == ' ':
                     continue
-                if (self.check_direction(row, col, 1, 0) or  # Horizontal
+                if (self.check_direction(row, col, 1, 0) or  # Horizontal move
                     self.check_direction(row, col, 0, 1) or  # Vertical
                     self.check_direction(row, col, 1, 1) or  # Diagonal down-right
                     self.check_direction(row, col, 1, -1)):  # Diagonal down-left
